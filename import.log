@@ -1,0 +1,47 @@
+Nov 02, 2026 3:09:35 AM MarksImporter importMarks
+WARNING: Line 2 [ICT002, ABC] NumberFormatException: For input string: "ABC"
+java.lang.NumberFormatException: For input string: "ABC"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:662)
+	at java.base/java.lang.Integer.parseInt(Integer.java:778)
+	at MarksImporter.importMarks(MarksImporter.java:54)
+	at MarksImporter.main(MarksImporter.java:95)
+
+Nov 02, 2026 3:09:35 AM MarksImporter importMarks
+WARNING: Line 3 [ICT001, 65] DuplicateStudentException: Duplicate student number: ICT001
+DuplicateStudentException: Duplicate student number: ICT001
+	at MarksImporter.importMarks(MarksImporter.java:62)
+	at MarksImporter.main(MarksImporter.java:95)
+
+Nov 02, 2026 3:12:01 AM MarksImporter importMarks
+WARNING: Line 2 [ICT002, ABC] NumberFormatException: For input string: "ABC"
+java.lang.NumberFormatException: For input string: "ABC"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:662)
+	at java.base/java.lang.Integer.parseInt(Integer.java:778)
+	at MarksImporter.importMarks(MarksImporter.java:54)
+	at MarksImporter.main(MarksImporter.java:95)
+
+Nov 02, 2026 3:12:01 AM MarksImporter importMarks
+WARNING: Line 3 [ICT001, 65] DuplicateStudentException: Duplicate student number: ICT001
+DuplicateStudentException: Duplicate student number: ICT001
+	at MarksImporter.importMarks(MarksImporter.java:62)
+	at MarksImporter.main(MarksImporter.java:95)
+
+Nov 02, 2026 3:12:01 AM MarksImporter importMarks
+WARNING: Line 5 [ICT004, 120] IllegalArgumentException: Mark 120 is outside the range 0..100
+java.lang.IllegalArgumentException: Mark 120 is outside the range 0..100
+	at MarksImporter.importMarks(MarksImporter.java:56)
+	at MarksImporter.main(MarksImporter.java:95)
+
+Nov 02, 2026 3:18:43 AM MarksImporter main
+SEVERE: FileNotFoundException: absent.txt (The system cannot find the file specified)
+java.io.FileNotFoundException: absent.txt (The system cannot find the file specified)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:213)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:152)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:106)
+	at java.base/java.io.FileReader.<init>(FileReader.java:60)
+	at MarksImporter.importMarks(MarksImporter.java:34)
+	at MarksImporter.main(MarksImporter.java:95)
+
